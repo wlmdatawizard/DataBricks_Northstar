@@ -5,7 +5,7 @@ from itertools import islice
 import json
 from pathlib import Path
 from databricks.sdk.service.jobs import JobsAPI
-from object_explorer import build_object_map
+
 
 VALID_VIEWS = {
     "summary",
@@ -980,3 +980,15 @@ def categorize_return_annotation(annotation):
         return "object"
 
     return "object"
+
+
+def main():
+    output_dir = Path(__file__).resolve().parent / "data" / "object_explorer"
+    hierarchy_path = output_dir / "databricks_jobs_hierarchy.json"
+
+    build_object_map(JobsAPI, hierarchy_output_path=hierarchy_path)
+    print(f"Saved hierarchy to {hierarchy_path}")
+
+
+if __name__ == "__main__":
+    main()
