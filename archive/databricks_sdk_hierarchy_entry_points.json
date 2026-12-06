@@ -1,0 +1,2154 @@
+{
+  "package": "databricks.sdk",
+  "ranking_order": [
+    "top-level export inferred from definitions and imports",
+    "distinct one-hop service classes",
+    "unique indirect public methods",
+    "direct public methods"
+  ],
+  "candidates_considered": 2610,
+  "entry_points": {
+    "WorkspaceClient": {
+      "class": "databricks.sdk.WorkspaceClient",
+      "top_level_exports": [
+        "WorkspaceClient"
+      ],
+      "direct_public_methods": 1,
+      "indirect_public_methods": 1284,
+      "service_properties": 146,
+      "distinct_service_classes": 146,
+      "services": {
+        "access_control": {
+          "property": "access_control",
+          "class": "databricks.sdk.service.iam.AccessControlAPI",
+          "public_method_count": 1,
+          "example_call_paths": [
+            "WorkspaceClient.access_control.check_policy()"
+          ]
+        },
+        "account_access_control_proxy": {
+          "property": "account_access_control_proxy",
+          "class": "databricks.sdk.service.iam.AccountAccessControlProxyAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "WorkspaceClient.account_access_control_proxy.get_assignable_roles_for_resource()",
+            "WorkspaceClient.account_access_control_proxy.get_rule_set()",
+            "WorkspaceClient.account_access_control_proxy.update_rule_set()"
+          ]
+        },
+        "agent_bricks": {
+          "property": "agent_bricks",
+          "class": "databricks.sdk.service.agentbricks.AgentBricksAPI",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "WorkspaceClient.agent_bricks.cancel_optimize()",
+            "WorkspaceClient.agent_bricks.create_custom_llm()",
+            "WorkspaceClient.agent_bricks.delete_custom_llm()"
+          ]
+        },
+        "agent_kit": {
+          "property": "agent_kit",
+          "class": "databricks.sdk.service.agentkit.AgentKitAPI",
+          "public_method_count": 35,
+          "example_call_paths": [
+            "WorkspaceClient.agent_kit.append_session_items()",
+            "WorkspaceClient.agent_kit.clear_session_items()",
+            "WorkspaceClient.agent_kit.create_memory()"
+          ]
+        },
+        "ai_functions": {
+          "property": "ai_functions",
+          "class": "databricks.sdk.service.aifunctions.AiFunctionsAPI",
+          "public_method_count": 8,
+          "example_call_paths": [
+            "WorkspaceClient.ai_functions.ai_classify()",
+            "WorkspaceClient.ai_functions.ai_decide()",
+            "WorkspaceClient.ai_functions.ai_extract()"
+          ]
+        },
+        "ai_gateway": {
+          "property": "ai_gateway",
+          "class": "databricks.sdk.service.catalog.AiGatewayAPI",
+          "public_method_count": 24,
+          "example_call_paths": [
+            "WorkspaceClient.ai_gateway.create_mcp_service()",
+            "WorkspaceClient.ai_gateway.create_mcp_service_user_mapped_credential()",
+            "WorkspaceClient.ai_gateway.create_model_provider_service()"
+          ]
+        },
+        "ai_search": {
+          "property": "ai_search",
+          "class": "databricks.sdk.service.aisearch.AiSearchAPI",
+          "public_method_count": 14,
+          "example_call_paths": [
+            "WorkspaceClient.ai_search.create_endpoint()",
+            "WorkspaceClient.ai_search.create_index()",
+            "WorkspaceClient.ai_search.delete_endpoint()"
+          ]
+        },
+        "alerts": {
+          "property": "alerts",
+          "class": "databricks.sdk.service.sql.AlertsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.alerts.create()",
+            "WorkspaceClient.alerts.get()",
+            "WorkspaceClient.alerts.list()"
+          ]
+        },
+        "alerts_legacy": {
+          "property": "alerts_legacy",
+          "class": "databricks.sdk.service.sql.AlertsLegacyAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.alerts_legacy.create()",
+            "WorkspaceClient.alerts_legacy.get()",
+            "WorkspaceClient.alerts_legacy.list()"
+          ]
+        },
+        "alerts_v2": {
+          "property": "alerts_v2",
+          "class": "databricks.sdk.service.sql.AlertsV2API",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.alerts_v2.create_alert()",
+            "WorkspaceClient.alerts_v2.get_alert()",
+            "WorkspaceClient.alerts_v2.list_alerts()"
+          ]
+        },
+        "api_client": {
+          "property": "api_client",
+          "class": "databricks.sdk.core.ApiClient",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "WorkspaceClient.api_client.do()",
+            "WorkspaceClient.api_client.get_oauth_token()"
+          ]
+        },
+        "apps": {
+          "property": "apps",
+          "class": "databricks.sdk.service.apps.AppsAPI",
+          "public_method_count": 36,
+          "example_call_paths": [
+            "WorkspaceClient.apps.create()",
+            "WorkspaceClient.apps.get()",
+            "WorkspaceClient.apps.list()"
+          ]
+        },
+        "apps_settings": {
+          "property": "apps_settings",
+          "class": "databricks.sdk.service.apps.AppsSettingsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.apps_settings.create_custom_template()",
+            "WorkspaceClient.apps_settings.delete_custom_template()",
+            "WorkspaceClient.apps_settings.get_custom_template()"
+          ]
+        },
+        "artifact_allowlists": {
+          "property": "artifact_allowlists",
+          "class": "databricks.sdk.service.catalog.ArtifactAllowlistsAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "WorkspaceClient.artifact_allowlists.get()",
+            "WorkspaceClient.artifact_allowlists.update()"
+          ]
+        },
+        "assume_group": {
+          "property": "assume_group",
+          "class": "databricks.sdk.service.iam.AssumeGroupAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "WorkspaceClient.assume_group.create_restricted_sharing_group()",
+            "WorkspaceClient.assume_group.delete_restricted_sharing_group()",
+            "WorkspaceClient.assume_group.get_restricted_sharing_group()"
+          ]
+        },
+        "bundle_deployments": {
+          "property": "bundle_deployments",
+          "class": "databricks.sdk.service.bundledeployments.BundleDeploymentsAPI",
+          "public_method_count": 17,
+          "example_call_paths": [
+            "WorkspaceClient.bundle_deployments.batch_update_operations()",
+            "WorkspaceClient.bundle_deployments.check_enrollments()",
+            "WorkspaceClient.bundle_deployments.complete_version()"
+          ]
+        },
+        "catalogs": {
+          "property": "catalogs",
+          "class": "databricks.sdk.service.catalog.CatalogsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.catalogs.create()",
+            "WorkspaceClient.catalogs.get()",
+            "WorkspaceClient.catalogs.list()"
+          ]
+        },
+        "clean_room_asset_revisions": {
+          "property": "clean_room_asset_revisions",
+          "class": "databricks.sdk.service.cleanrooms.CleanRoomAssetRevisionsAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "WorkspaceClient.clean_room_asset_revisions.get()",
+            "WorkspaceClient.clean_room_asset_revisions.list()"
+          ]
+        },
+        "clean_room_assets": {
+          "property": "clean_room_assets",
+          "class": "databricks.sdk.service.cleanrooms.CleanRoomAssetsAPI",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "WorkspaceClient.clean_room_assets.create()",
+            "WorkspaceClient.clean_room_assets.get()",
+            "WorkspaceClient.clean_room_assets.list()"
+          ]
+        },
+        "clean_room_auto_approval_rules": {
+          "property": "clean_room_auto_approval_rules",
+          "class": "databricks.sdk.service.cleanrooms.CleanRoomAutoApprovalRulesAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.clean_room_auto_approval_rules.create()",
+            "WorkspaceClient.clean_room_auto_approval_rules.get()",
+            "WorkspaceClient.clean_room_auto_approval_rules.list()"
+          ]
+        },
+        "clean_room_task_runs": {
+          "property": "clean_room_task_runs",
+          "class": "databricks.sdk.service.cleanrooms.CleanRoomTaskRunsAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "WorkspaceClient.clean_room_task_runs.list()",
+            "WorkspaceClient.clean_room_task_runs.list_clean_room_task_runs_handler()"
+          ]
+        },
+        "clean_rooms": {
+          "property": "clean_rooms",
+          "class": "databricks.sdk.service.cleanrooms.CleanRoomsAPI",
+          "public_method_count": 8,
+          "example_call_paths": [
+            "WorkspaceClient.clean_rooms.create()",
+            "WorkspaceClient.clean_rooms.get()",
+            "WorkspaceClient.clean_rooms.list()"
+          ]
+        },
+        "cluster_policies": {
+          "property": "cluster_policies",
+          "class": "databricks.sdk.service.compute.ClusterPoliciesAPI",
+          "public_method_count": 9,
+          "example_call_paths": [
+            "WorkspaceClient.cluster_policies.create()",
+            "WorkspaceClient.cluster_policies.get()",
+            "WorkspaceClient.cluster_policies.list()"
+          ]
+        },
+        "clusters": {
+          "property": "clusters",
+          "class": "databricks.sdk.mixins.compute.ClustersExt",
+          "public_method_count": 33,
+          "example_call_paths": [
+            "WorkspaceClient.clusters.create()",
+            "WorkspaceClient.clusters.get()",
+            "WorkspaceClient.clusters.list()"
+          ]
+        },
+        "command_execution": {
+          "property": "command_execution",
+          "class": "databricks.sdk.service.compute.CommandExecutionAPI",
+          "public_method_count": 12,
+          "example_call_paths": [
+            "WorkspaceClient.command_execution.create()",
+            "WorkspaceClient.command_execution.cancel()",
+            "WorkspaceClient.command_execution.cancel_and_wait()"
+          ]
+        },
+        "compute_migrations": {
+          "property": "compute_migrations",
+          "class": "databricks.sdk.service.computemigrations.ComputeMigrationsAPI",
+          "public_method_count": 9,
+          "example_call_paths": [
+            "WorkspaceClient.compute_migrations.create()",
+            "WorkspaceClient.compute_migrations.get()",
+            "WorkspaceClient.compute_migrations.list()"
+          ]
+        },
+        "connections": {
+          "property": "connections",
+          "class": "databricks.sdk.service.catalog.ConnectionsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.connections.create()",
+            "WorkspaceClient.connections.get()",
+            "WorkspaceClient.connections.list()"
+          ]
+        },
+        "consumer_fulfillments": {
+          "property": "consumer_fulfillments",
+          "class": "databricks.sdk.service.marketplace.ConsumerFulfillmentsAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "WorkspaceClient.consumer_fulfillments.get()",
+            "WorkspaceClient.consumer_fulfillments.list()"
+          ]
+        },
+        "consumer_installations": {
+          "property": "consumer_installations",
+          "class": "databricks.sdk.service.marketplace.ConsumerInstallationsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.consumer_installations.create()",
+            "WorkspaceClient.consumer_installations.list()",
+            "WorkspaceClient.consumer_installations.delete()"
+          ]
+        },
+        "consumer_listings": {
+          "property": "consumer_listings",
+          "class": "databricks.sdk.service.marketplace.ConsumerListingsAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "WorkspaceClient.consumer_listings.get()",
+            "WorkspaceClient.consumer_listings.list()",
+            "WorkspaceClient.consumer_listings.batch_get()"
+          ]
+        },
+        "consumer_personalization_requests": {
+          "property": "consumer_personalization_requests",
+          "class": "databricks.sdk.service.marketplace.ConsumerPersonalizationRequestsAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "WorkspaceClient.consumer_personalization_requests.create()",
+            "WorkspaceClient.consumer_personalization_requests.get()",
+            "WorkspaceClient.consumer_personalization_requests.list()"
+          ]
+        },
+        "consumer_providers": {
+          "property": "consumer_providers",
+          "class": "databricks.sdk.service.marketplace.ConsumerProvidersAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "WorkspaceClient.consumer_providers.get()",
+            "WorkspaceClient.consumer_providers.list()",
+            "WorkspaceClient.consumer_providers.batch_get()"
+          ]
+        },
+        "credentials": {
+          "property": "credentials",
+          "class": "databricks.sdk.service.catalog.CredentialsAPI",
+          "public_method_count": 7,
+          "example_call_paths": [
+            "WorkspaceClient.credentials.create_credential()",
+            "WorkspaceClient.credentials.delete_credential()",
+            "WorkspaceClient.credentials.generate_temporary_service_credential()"
+          ]
+        },
+        "credentials_manager": {
+          "property": "credentials_manager",
+          "class": "databricks.sdk.service.settings.CredentialsManagerAPI",
+          "public_method_count": 1,
+          "example_call_paths": [
+            "WorkspaceClient.credentials_manager.exchange_token()"
+          ]
+        },
+        "current_user": {
+          "property": "current_user",
+          "class": "databricks.sdk.service.iam.CurrentUserAPI",
+          "public_method_count": 1,
+          "example_call_paths": [
+            "WorkspaceClient.current_user.me()"
+          ]
+        },
+        "dashboard_widgets": {
+          "property": "dashboard_widgets",
+          "class": "databricks.sdk.service.sql.DashboardWidgetsAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "WorkspaceClient.dashboard_widgets.create()",
+            "WorkspaceClient.dashboard_widgets.delete()",
+            "WorkspaceClient.dashboard_widgets.update()"
+          ]
+        },
+        "dashboards": {
+          "property": "dashboards",
+          "class": "databricks.sdk.service.sql.DashboardsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.dashboards.get()",
+            "WorkspaceClient.dashboards.list()",
+            "WorkspaceClient.dashboards.delete()"
+          ]
+        },
+        "data_classification": {
+          "property": "data_classification",
+          "class": "databricks.sdk.service.dataclassification.DataClassificationAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.data_classification.create_catalog_config()",
+            "WorkspaceClient.data_classification.delete_catalog_config()",
+            "WorkspaceClient.data_classification.get_catalog_config()"
+          ]
+        },
+        "data_quality": {
+          "property": "data_quality",
+          "class": "databricks.sdk.service.dataquality.DataQualityAPI",
+          "public_method_count": 11,
+          "example_call_paths": [
+            "WorkspaceClient.data_quality.cancel_refresh()",
+            "WorkspaceClient.data_quality.create_monitor()",
+            "WorkspaceClient.data_quality.create_refresh()"
+          ]
+        },
+        "data_sources": {
+          "property": "data_sources",
+          "class": "databricks.sdk.service.sql.DataSourcesAPI",
+          "public_method_count": 1,
+          "example_call_paths": [
+            "WorkspaceClient.data_sources.list()"
+          ]
+        },
+        "database": {
+          "property": "database",
+          "class": "databricks.sdk.service.database.DatabaseAPI",
+          "public_method_count": 26,
+          "example_call_paths": [
+            "WorkspaceClient.database.create_database_catalog()",
+            "WorkspaceClient.database.create_database_instance()",
+            "WorkspaceClient.database.create_database_instance_and_wait()"
+          ]
+        },
+        "dbfs": {
+          "property": "dbfs",
+          "class": "databricks.sdk.mixins.files.DbfsExt",
+          "public_method_count": 16,
+          "example_call_paths": [
+            "WorkspaceClient.dbfs.create()",
+            "WorkspaceClient.dbfs.list()",
+            "WorkspaceClient.dbfs.add_block()"
+          ]
+        },
+        "dbsql_permissions": {
+          "property": "dbsql_permissions",
+          "class": "databricks.sdk.service.sql.DbsqlPermissionsAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "WorkspaceClient.dbsql_permissions.get()",
+            "WorkspaceClient.dbsql_permissions.set()",
+            "WorkspaceClient.dbsql_permissions.transfer_ownership()"
+          ]
+        },
+        "domains": {
+          "property": "domains",
+          "class": "databricks.sdk.service.domains.DomainsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.domains.create_domain()",
+            "WorkspaceClient.domains.delete_domain()",
+            "WorkspaceClient.domains.get_domain()"
+          ]
+        },
+        "entity_tag_assignments": {
+          "property": "entity_tag_assignments",
+          "class": "databricks.sdk.service.catalog.EntityTagAssignmentsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.entity_tag_assignments.create()",
+            "WorkspaceClient.entity_tag_assignments.get()",
+            "WorkspaceClient.entity_tag_assignments.list()"
+          ]
+        },
+        "environments": {
+          "property": "environments",
+          "class": "databricks.sdk.service.environments.EnvironmentsAPI",
+          "public_method_count": 9,
+          "example_call_paths": [
+            "WorkspaceClient.environments.create_workspace_base_environment()",
+            "WorkspaceClient.environments.delete_workspace_base_environment()",
+            "WorkspaceClient.environments.get_default_workspace_base_environment()"
+          ]
+        },
+        "experiments": {
+          "property": "experiments",
+          "class": "databricks.sdk.service.ml.ExperimentsAPI",
+          "public_method_count": 43,
+          "example_call_paths": [
+            "WorkspaceClient.experiments.create_experiment()",
+            "WorkspaceClient.experiments.create_issue()",
+            "WorkspaceClient.experiments.create_logged_model()"
+          ]
+        },
+        "external_lineage": {
+          "property": "external_lineage",
+          "class": "databricks.sdk.service.catalog.ExternalLineageAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "WorkspaceClient.external_lineage.create_external_lineage_relationship()",
+            "WorkspaceClient.external_lineage.delete_external_lineage_relationship()",
+            "WorkspaceClient.external_lineage.list_external_lineage_relationships()"
+          ]
+        },
+        "external_locations": {
+          "property": "external_locations",
+          "class": "databricks.sdk.service.catalog.ExternalLocationsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.external_locations.create()",
+            "WorkspaceClient.external_locations.get()",
+            "WorkspaceClient.external_locations.list()"
+          ]
+        },
+        "external_metadata": {
+          "property": "external_metadata",
+          "class": "databricks.sdk.service.catalog.ExternalMetadataAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.external_metadata.create_external_metadata()",
+            "WorkspaceClient.external_metadata.delete_external_metadata()",
+            "WorkspaceClient.external_metadata.get_external_metadata()"
+          ]
+        },
+        "feature_engineering": {
+          "property": "feature_engineering",
+          "class": "databricks.sdk.service.ml.FeatureEngineeringAPI",
+          "public_method_count": 33,
+          "example_call_paths": [
+            "WorkspaceClient.feature_engineering.backfill_features()",
+            "WorkspaceClient.feature_engineering.batch_create_materialized_features()",
+            "WorkspaceClient.feature_engineering.cancel_operation()"
+          ]
+        },
+        "feature_store": {
+          "property": "feature_store",
+          "class": "databricks.sdk.service.ml.FeatureStoreAPI",
+          "public_method_count": 7,
+          "example_call_paths": [
+            "WorkspaceClient.feature_store.create_online_store()",
+            "WorkspaceClient.feature_store.delete_online_store()",
+            "WorkspaceClient.feature_store.delete_online_table()"
+          ]
+        },
+        "files": {
+          "property": "files",
+          "class": "databricks.sdk.mixins.files.FilesExt",
+          "public_method_count": 10,
+          "example_call_paths": [
+            "WorkspaceClient.files.create_directory()",
+            "WorkspaceClient.files.delete()",
+            "WorkspaceClient.files.delete_directory()"
+          ]
+        },
+        "forecasting": {
+          "property": "forecasting",
+          "class": "databricks.sdk.service.ml.ForecastingAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "WorkspaceClient.forecasting.create_experiment()",
+            "WorkspaceClient.forecasting.create_experiment_and_wait()",
+            "WorkspaceClient.forecasting.get_experiment()"
+          ]
+        },
+        "functions": {
+          "property": "functions",
+          "class": "databricks.sdk.service.catalog.FunctionsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.functions.create()",
+            "WorkspaceClient.functions.get()",
+            "WorkspaceClient.functions.list()"
+          ]
+        },
+        "genie": {
+          "property": "genie",
+          "class": "databricks.sdk.service.dashboards.GenieAPI",
+          "public_method_count": 33,
+          "example_call_paths": [
+            "WorkspaceClient.genie.create_message()",
+            "WorkspaceClient.genie.create_message_and_wait()",
+            "WorkspaceClient.genie.create_message_comment()"
+          ]
+        },
+        "genie_agents": {
+          "property": "genie_agents",
+          "class": "databricks.sdk.service.genieagents.GenieAgentsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.genie_agents.create_genie_agent()",
+            "WorkspaceClient.genie_agents.delete_genie_agent()",
+            "WorkspaceClient.genie_agents.get_genie_agent()"
+          ]
+        },
+        "genie_migrate": {
+          "property": "genie_migrate",
+          "class": "databricks.sdk.service.geniemigrate.GenieMigrateAPI",
+          "public_method_count": 14,
+          "example_call_paths": [
+            "WorkspaceClient.genie_migrate.create()",
+            "WorkspaceClient.genie_migrate.get()",
+            "WorkspaceClient.genie_migrate.list()"
+          ]
+        },
+        "git_credentials": {
+          "property": "git_credentials",
+          "class": "databricks.sdk.service.workspace.GitCredentialsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.git_credentials.create()",
+            "WorkspaceClient.git_credentials.get()",
+            "WorkspaceClient.git_credentials.list()"
+          ]
+        },
+        "global_init_scripts": {
+          "property": "global_init_scripts",
+          "class": "databricks.sdk.service.compute.GlobalInitScriptsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.global_init_scripts.create()",
+            "WorkspaceClient.global_init_scripts.get()",
+            "WorkspaceClient.global_init_scripts.list()"
+          ]
+        },
+        "grants": {
+          "property": "grants",
+          "class": "databricks.sdk.service.catalog.GrantsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.grants.get()",
+            "WorkspaceClient.grants.list()",
+            "WorkspaceClient.grants.get_effective()"
+          ]
+        },
+        "groups": {
+          "property": "groups",
+          "class": "databricks.sdk.service.iam.GroupsAPI",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "WorkspaceClient.groups.create()",
+            "WorkspaceClient.groups.get()",
+            "WorkspaceClient.groups.list()"
+          ]
+        },
+        "groups_v2": {
+          "property": "groups_v2",
+          "class": "databricks.sdk.service.iam.GroupsV2API",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "WorkspaceClient.groups_v2.create()",
+            "WorkspaceClient.groups_v2.get()",
+            "WorkspaceClient.groups_v2.list()"
+          ]
+        },
+        "instance_pools": {
+          "property": "instance_pools",
+          "class": "databricks.sdk.service.compute.InstancePoolsAPI",
+          "public_method_count": 9,
+          "example_call_paths": [
+            "WorkspaceClient.instance_pools.create()",
+            "WorkspaceClient.instance_pools.get()",
+            "WorkspaceClient.instance_pools.list()"
+          ]
+        },
+        "instance_profiles": {
+          "property": "instance_profiles",
+          "class": "databricks.sdk.service.compute.InstanceProfilesAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "WorkspaceClient.instance_profiles.list()",
+            "WorkspaceClient.instance_profiles.add()",
+            "WorkspaceClient.instance_profiles.edit()"
+          ]
+        },
+        "ip_access_lists": {
+          "property": "ip_access_lists",
+          "class": "databricks.sdk.service.settings.IpAccessListsAPI",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "WorkspaceClient.ip_access_lists.create()",
+            "WorkspaceClient.ip_access_lists.get()",
+            "WorkspaceClient.ip_access_lists.list()"
+          ]
+        },
+        "jobs": {
+          "property": "jobs",
+          "class": "databricks.sdk.mixins.jobs.JobsExt",
+          "public_method_count": 25,
+          "example_call_paths": [
+            "WorkspaceClient.jobs.create()",
+            "WorkspaceClient.jobs.get()",
+            "WorkspaceClient.jobs.list()"
+          ]
+        },
+        "knowledge_assistants": {
+          "property": "knowledge_assistants",
+          "class": "databricks.sdk.service.knowledgeassistants.KnowledgeAssistantsAPI",
+          "public_method_count": 20,
+          "example_call_paths": [
+            "WorkspaceClient.knowledge_assistants.create_example()",
+            "WorkspaceClient.knowledge_assistants.create_knowledge_assistant()",
+            "WorkspaceClient.knowledge_assistants.create_knowledge_source()"
+          ]
+        },
+        "lakeview": {
+          "property": "lakeview",
+          "class": "databricks.sdk.service.dashboards.LakeviewAPI",
+          "public_method_count": 19,
+          "example_call_paths": [
+            "WorkspaceClient.lakeview.create()",
+            "WorkspaceClient.lakeview.get()",
+            "WorkspaceClient.lakeview.list()"
+          ]
+        },
+        "lakeview_embedded": {
+          "property": "lakeview_embedded",
+          "class": "databricks.sdk.service.dashboards.LakeviewEmbeddedAPI",
+          "public_method_count": 1,
+          "example_call_paths": [
+            "WorkspaceClient.lakeview_embedded.get_published_dashboard_token_info()"
+          ]
+        },
+        "lakewatch": {
+          "property": "lakewatch",
+          "class": "databricks.sdk.service.lakewatch.LakewatchAPI",
+          "public_method_count": 30,
+          "example_call_paths": [
+            "WorkspaceClient.lakewatch.create_datasource()",
+            "WorkspaceClient.lakewatch.create_parser()",
+            "WorkspaceClient.lakewatch.create_parser_version()"
+          ]
+        },
+        "libraries": {
+          "property": "libraries",
+          "class": "databricks.sdk.service.compute.LibrariesAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "WorkspaceClient.libraries.all_cluster_statuses()",
+            "WorkspaceClient.libraries.cluster_status()",
+            "WorkspaceClient.libraries.install()"
+          ]
+        },
+        "materialized_features": {
+          "property": "materialized_features",
+          "class": "databricks.sdk.service.ml.MaterializedFeaturesAPI",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "WorkspaceClient.materialized_features.create_feature_tag()",
+            "WorkspaceClient.materialized_features.delete_feature_tag()",
+            "WorkspaceClient.materialized_features.get_feature_lineage()"
+          ]
+        },
+        "metastores": {
+          "property": "metastores",
+          "class": "databricks.sdk.service.catalog.MetastoresAPI",
+          "public_method_count": 11,
+          "example_call_paths": [
+            "WorkspaceClient.metastores.create()",
+            "WorkspaceClient.metastores.get()",
+            "WorkspaceClient.metastores.list()"
+          ]
+        },
+        "model_registry": {
+          "property": "model_registry",
+          "class": "databricks.sdk.service.ml.ModelRegistryAPI",
+          "public_method_count": 36,
+          "example_call_paths": [
+            "WorkspaceClient.model_registry.approve_transition_request()",
+            "WorkspaceClient.model_registry.create_comment()",
+            "WorkspaceClient.model_registry.create_model()"
+          ]
+        },
+        "model_versions": {
+          "property": "model_versions",
+          "class": "databricks.sdk.service.catalog.ModelVersionsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.model_versions.get()",
+            "WorkspaceClient.model_versions.list()",
+            "WorkspaceClient.model_versions.delete()"
+          ]
+        },
+        "notification_destinations": {
+          "property": "notification_destinations",
+          "class": "databricks.sdk.service.settings.NotificationDestinationsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.notification_destinations.create()",
+            "WorkspaceClient.notification_destinations.get()",
+            "WorkspaceClient.notification_destinations.list()"
+          ]
+        },
+        "online_tables": {
+          "property": "online_tables",
+          "class": "databricks.sdk.service.catalog.OnlineTablesAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.online_tables.create()",
+            "WorkspaceClient.online_tables.get()",
+            "WorkspaceClient.online_tables.create_and_wait()"
+          ]
+        },
+        "permission_migration": {
+          "property": "permission_migration",
+          "class": "databricks.sdk.service.iam.PermissionMigrationAPI",
+          "public_method_count": 1,
+          "example_call_paths": [
+            "WorkspaceClient.permission_migration.migrate_permissions()"
+          ]
+        },
+        "permissions": {
+          "property": "permissions",
+          "class": "databricks.sdk.service.iam.PermissionsAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "WorkspaceClient.permissions.get()",
+            "WorkspaceClient.permissions.get_permission_levels()",
+            "WorkspaceClient.permissions.set()"
+          ]
+        },
+        "pipelines": {
+          "property": "pipelines",
+          "class": "databricks.sdk.service.pipelines.PipelinesAPI",
+          "public_method_count": 18,
+          "example_call_paths": [
+            "WorkspaceClient.pipelines.create()",
+            "WorkspaceClient.pipelines.get()",
+            "WorkspaceClient.pipelines.apply_environment()"
+          ]
+        },
+        "policies": {
+          "property": "policies",
+          "class": "databricks.sdk.service.catalog.PoliciesAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.policies.create_policy()",
+            "WorkspaceClient.policies.delete_policy()",
+            "WorkspaceClient.policies.get_policy()"
+          ]
+        },
+        "policy_compliance_for_clusters": {
+          "property": "policy_compliance_for_clusters",
+          "class": "databricks.sdk.service.compute.PolicyComplianceForClustersAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "WorkspaceClient.policy_compliance_for_clusters.cancel_pending_cluster_enforcement()",
+            "WorkspaceClient.policy_compliance_for_clusters.enforce_compliance()",
+            "WorkspaceClient.policy_compliance_for_clusters.get_compliance()"
+          ]
+        },
+        "policy_compliance_for_jobs": {
+          "property": "policy_compliance_for_jobs",
+          "class": "databricks.sdk.service.jobs.PolicyComplianceForJobsAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "WorkspaceClient.policy_compliance_for_jobs.enforce_compliance()",
+            "WorkspaceClient.policy_compliance_for_jobs.get_compliance()",
+            "WorkspaceClient.policy_compliance_for_jobs.list_compliance()"
+          ]
+        },
+        "policy_families": {
+          "property": "policy_families",
+          "class": "databricks.sdk.service.compute.PolicyFamiliesAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "WorkspaceClient.policy_families.get()",
+            "WorkspaceClient.policy_families.list()"
+          ]
+        },
+        "postgres": {
+          "property": "postgres",
+          "class": "databricks.sdk.service.postgres.PostgresAPI",
+          "public_method_count": 63,
+          "example_call_paths": [
+            "WorkspaceClient.postgres.acknowledge_assessment_warnings()",
+            "WorkspaceClient.postgres.assess_migration()",
+            "WorkspaceClient.postgres.create_branch()"
+          ]
+        },
+        "provider_exchange_filters": {
+          "property": "provider_exchange_filters",
+          "class": "databricks.sdk.service.marketplace.ProviderExchangeFiltersAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "WorkspaceClient.provider_exchange_filters.create()",
+            "WorkspaceClient.provider_exchange_filters.list()",
+            "WorkspaceClient.provider_exchange_filters.delete()"
+          ]
+        },
+        "provider_exchanges": {
+          "property": "provider_exchanges",
+          "class": "databricks.sdk.service.marketplace.ProviderExchangesAPI",
+          "public_method_count": 9,
+          "example_call_paths": [
+            "WorkspaceClient.provider_exchanges.create()",
+            "WorkspaceClient.provider_exchanges.get()",
+            "WorkspaceClient.provider_exchanges.list()"
+          ]
+        },
+        "provider_files": {
+          "property": "provider_files",
+          "class": "databricks.sdk.service.marketplace.ProviderFilesAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "WorkspaceClient.provider_files.create()",
+            "WorkspaceClient.provider_files.get()",
+            "WorkspaceClient.provider_files.list()"
+          ]
+        },
+        "provider_listings": {
+          "property": "provider_listings",
+          "class": "databricks.sdk.service.marketplace.ProviderListingsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.provider_listings.create()",
+            "WorkspaceClient.provider_listings.get()",
+            "WorkspaceClient.provider_listings.list()"
+          ]
+        },
+        "provider_personalization_requests": {
+          "property": "provider_personalization_requests",
+          "class": "databricks.sdk.service.marketplace.ProviderPersonalizationRequestsAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "WorkspaceClient.provider_personalization_requests.list()",
+            "WorkspaceClient.provider_personalization_requests.update()"
+          ]
+        },
+        "provider_provider_analytics_dashboards": {
+          "property": "provider_provider_analytics_dashboards",
+          "class": "databricks.sdk.service.marketplace.ProviderProviderAnalyticsDashboardsAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "WorkspaceClient.provider_provider_analytics_dashboards.create()",
+            "WorkspaceClient.provider_provider_analytics_dashboards.get()",
+            "WorkspaceClient.provider_provider_analytics_dashboards.get_latest_version()"
+          ]
+        },
+        "provider_providers": {
+          "property": "provider_providers",
+          "class": "databricks.sdk.service.marketplace.ProviderProvidersAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.provider_providers.create()",
+            "WorkspaceClient.provider_providers.get()",
+            "WorkspaceClient.provider_providers.list()"
+          ]
+        },
+        "providers": {
+          "property": "providers",
+          "class": "databricks.sdk.service.sharing.ProvidersAPI",
+          "public_method_count": 7,
+          "example_call_paths": [
+            "WorkspaceClient.providers.create()",
+            "WorkspaceClient.providers.get()",
+            "WorkspaceClient.providers.list()"
+          ]
+        },
+        "quality_monitor_v2": {
+          "property": "quality_monitor_v2",
+          "class": "databricks.sdk.service.qualitymonitorv2.QualityMonitorV2API",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.quality_monitor_v2.create_quality_monitor()",
+            "WorkspaceClient.quality_monitor_v2.delete_quality_monitor()",
+            "WorkspaceClient.quality_monitor_v2.get_quality_monitor()"
+          ]
+        },
+        "quality_monitors": {
+          "property": "quality_monitors",
+          "class": "databricks.sdk.service.catalog.QualityMonitorsAPI",
+          "public_method_count": 9,
+          "example_call_paths": [
+            "WorkspaceClient.quality_monitors.create()",
+            "WorkspaceClient.quality_monitors.get()",
+            "WorkspaceClient.quality_monitors.cancel_refresh()"
+          ]
+        },
+        "queries": {
+          "property": "queries",
+          "class": "databricks.sdk.service.sql.QueriesAPI",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "WorkspaceClient.queries.create()",
+            "WorkspaceClient.queries.get()",
+            "WorkspaceClient.queries.list()"
+          ]
+        },
+        "queries_legacy": {
+          "property": "queries_legacy",
+          "class": "databricks.sdk.service.sql.QueriesLegacyAPI",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "WorkspaceClient.queries_legacy.create()",
+            "WorkspaceClient.queries_legacy.get()",
+            "WorkspaceClient.queries_legacy.list()"
+          ]
+        },
+        "query_history": {
+          "property": "query_history",
+          "class": "databricks.sdk.service.sql.QueryHistoryAPI",
+          "public_method_count": 1,
+          "example_call_paths": [
+            "WorkspaceClient.query_history.list()"
+          ]
+        },
+        "query_visualizations": {
+          "property": "query_visualizations",
+          "class": "databricks.sdk.service.sql.QueryVisualizationsAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "WorkspaceClient.query_visualizations.create()",
+            "WorkspaceClient.query_visualizations.delete()",
+            "WorkspaceClient.query_visualizations.update()"
+          ]
+        },
+        "query_visualizations_legacy": {
+          "property": "query_visualizations_legacy",
+          "class": "databricks.sdk.service.sql.QueryVisualizationsLegacyAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "WorkspaceClient.query_visualizations_legacy.create()",
+            "WorkspaceClient.query_visualizations_legacy.delete()",
+            "WorkspaceClient.query_visualizations_legacy.update()"
+          ]
+        },
+        "recipient_activation": {
+          "property": "recipient_activation",
+          "class": "databricks.sdk.service.sharing.RecipientActivationAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "WorkspaceClient.recipient_activation.get_activation_url_info()",
+            "WorkspaceClient.recipient_activation.retrieve_token()"
+          ]
+        },
+        "recipient_federation_policies": {
+          "property": "recipient_federation_policies",
+          "class": "databricks.sdk.service.sharing.RecipientFederationPoliciesAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "WorkspaceClient.recipient_federation_policies.create()",
+            "WorkspaceClient.recipient_federation_policies.list()",
+            "WorkspaceClient.recipient_federation_policies.delete()"
+          ]
+        },
+        "recipients": {
+          "property": "recipients",
+          "class": "databricks.sdk.service.sharing.RecipientsAPI",
+          "public_method_count": 7,
+          "example_call_paths": [
+            "WorkspaceClient.recipients.create()",
+            "WorkspaceClient.recipients.get()",
+            "WorkspaceClient.recipients.list()"
+          ]
+        },
+        "redash_config": {
+          "property": "redash_config",
+          "class": "databricks.sdk.service.sql.RedashConfigAPI",
+          "public_method_count": 1,
+          "example_call_paths": [
+            "WorkspaceClient.redash_config.get_config()"
+          ]
+        },
+        "registered_models": {
+          "property": "registered_models",
+          "class": "databricks.sdk.service.catalog.RegisteredModelsAPI",
+          "public_method_count": 7,
+          "example_call_paths": [
+            "WorkspaceClient.registered_models.create()",
+            "WorkspaceClient.registered_models.get()",
+            "WorkspaceClient.registered_models.list()"
+          ]
+        },
+        "repos": {
+          "property": "repos",
+          "class": "databricks.sdk.service.workspace.ReposAPI",
+          "public_method_count": 9,
+          "example_call_paths": [
+            "WorkspaceClient.repos.create()",
+            "WorkspaceClient.repos.get()",
+            "WorkspaceClient.repos.list()"
+          ]
+        },
+        "resource_quotas": {
+          "property": "resource_quotas",
+          "class": "databricks.sdk.service.catalog.ResourceQuotasAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "WorkspaceClient.resource_quotas.get_quota()",
+            "WorkspaceClient.resource_quotas.list_quotas()"
+          ]
+        },
+        "rfa": {
+          "property": "rfa",
+          "class": "databricks.sdk.service.catalog.RfaAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "WorkspaceClient.rfa.batch_create_access_requests()",
+            "WorkspaceClient.rfa.get_access_request_destinations()",
+            "WorkspaceClient.rfa.update_access_request_destinations()"
+          ]
+        },
+        "sandbox": {
+          "property": "sandbox",
+          "class": "databricks.sdk.mixins.sandbox.SandboxExt",
+          "public_method_count": 19,
+          "example_call_paths": [
+            "WorkspaceClient.sandbox.connect_command()",
+            "WorkspaceClient.sandbox.create_directory()",
+            "WorkspaceClient.sandbox.create_sandbox()"
+          ]
+        },
+        "schemas": {
+          "property": "schemas",
+          "class": "databricks.sdk.service.catalog.SchemasAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.schemas.create()",
+            "WorkspaceClient.schemas.get()",
+            "WorkspaceClient.schemas.list()"
+          ]
+        },
+        "secrets": {
+          "property": "secrets",
+          "class": "databricks.sdk.service.workspace.SecretsAPI",
+          "public_method_count": 11,
+          "example_call_paths": [
+            "WorkspaceClient.secrets.create_scope()",
+            "WorkspaceClient.secrets.delete_acl()",
+            "WorkspaceClient.secrets.delete_scope()"
+          ]
+        },
+        "secrets_uc": {
+          "property": "secrets_uc",
+          "class": "databricks.sdk.service.catalog.SecretsUcAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.secrets_uc.create_secret()",
+            "WorkspaceClient.secrets_uc.delete_secret()",
+            "WorkspaceClient.secrets_uc.get_secret()"
+          ]
+        },
+        "serverless_compute_service": {
+          "property": "serverless_compute_service",
+          "class": "databricks.sdk.service.compute.ServerlessComputeServiceAPI",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "WorkspaceClient.serverless_compute_service.list()",
+            "WorkspaceClient.serverless_compute_service.create_compute_policy()",
+            "WorkspaceClient.serverless_compute_service.delete_compute_policy()"
+          ]
+        },
+        "service_principal_secrets_proxy": {
+          "property": "service_principal_secrets_proxy",
+          "class": "databricks.sdk.service.oauth2.ServicePrincipalSecretsProxyAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "WorkspaceClient.service_principal_secrets_proxy.create()",
+            "WorkspaceClient.service_principal_secrets_proxy.list()",
+            "WorkspaceClient.service_principal_secrets_proxy.delete()"
+          ]
+        },
+        "service_principals": {
+          "property": "service_principals",
+          "class": "databricks.sdk.service.iam.ServicePrincipalsAPI",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "WorkspaceClient.service_principals.create()",
+            "WorkspaceClient.service_principals.get()",
+            "WorkspaceClient.service_principals.list()"
+          ]
+        },
+        "service_principals_v2": {
+          "property": "service_principals_v2",
+          "class": "databricks.sdk.service.iam.ServicePrincipalsV2API",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "WorkspaceClient.service_principals_v2.create()",
+            "WorkspaceClient.service_principals_v2.get()",
+            "WorkspaceClient.service_principals_v2.list()"
+          ]
+        },
+        "serving_endpoints": {
+          "property": "serving_endpoints",
+          "class": "databricks.sdk.mixins.open_ai_client.ServingEndpointsExt",
+          "public_method_count": 29,
+          "example_call_paths": [
+            "WorkspaceClient.serving_endpoints.create()",
+            "WorkspaceClient.serving_endpoints.get()",
+            "WorkspaceClient.serving_endpoints.list()"
+          ]
+        },
+        "serving_endpoints_data_plane": {
+          "property": "serving_endpoints_data_plane",
+          "class": "databricks.sdk.service.serving.ServingEndpointsDataPlaneAPI",
+          "public_method_count": 1,
+          "example_call_paths": [
+            "WorkspaceClient.serving_endpoints_data_plane.query()"
+          ]
+        },
+        "shares": {
+          "property": "shares",
+          "class": "databricks.sdk.service.sharing.SharesAPI",
+          "public_method_count": 7,
+          "example_call_paths": [
+            "WorkspaceClient.shares.create()",
+            "WorkspaceClient.shares.get()",
+            "WorkspaceClient.shares.delete()"
+          ]
+        },
+        "software_artifacts": {
+          "property": "software_artifacts",
+          "class": "databricks.sdk.service.softwareartifacts.SoftwareArtifactsAPI",
+          "public_method_count": 8,
+          "example_call_paths": [
+            "WorkspaceClient.software_artifacts.delete_software_artifact()",
+            "WorkspaceClient.software_artifacts.delete_software_artifact_version()",
+            "WorkspaceClient.software_artifacts.get_software_artifact()"
+          ]
+        },
+        "statement_execution": {
+          "property": "statement_execution",
+          "class": "databricks.sdk.service.sql.StatementExecutionAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "WorkspaceClient.statement_execution.cancel_execution()",
+            "WorkspaceClient.statement_execution.execute_statement()",
+            "WorkspaceClient.statement_execution.get_statement()"
+          ]
+        },
+        "statement_execution_v2": {
+          "property": "statement_execution_v2",
+          "class": "databricks.sdk.service.statementexecutionv2.StatementExecutionV2API",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "WorkspaceClient.statement_execution_v2.cancel_statement()",
+            "WorkspaceClient.statement_execution_v2.execute_statement()",
+            "WorkspaceClient.statement_execution_v2.get_result_data()"
+          ]
+        },
+        "storage_credentials": {
+          "property": "storage_credentials",
+          "class": "databricks.sdk.service.catalog.StorageCredentialsAPI",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "WorkspaceClient.storage_credentials.create()",
+            "WorkspaceClient.storage_credentials.get()",
+            "WorkspaceClient.storage_credentials.list()"
+          ]
+        },
+        "supervisor_agents": {
+          "property": "supervisor_agents",
+          "class": "databricks.sdk.service.supervisoragents.SupervisorAgentsAPI",
+          "public_method_count": 19,
+          "example_call_paths": [
+            "WorkspaceClient.supervisor_agents.create_example()",
+            "WorkspaceClient.supervisor_agents.create_supervisor_agent()",
+            "WorkspaceClient.supervisor_agents.create_tool()"
+          ]
+        },
+        "system_schemas": {
+          "property": "system_schemas",
+          "class": "databricks.sdk.service.catalog.SystemSchemasAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "WorkspaceClient.system_schemas.list()",
+            "WorkspaceClient.system_schemas.disable()",
+            "WorkspaceClient.system_schemas.enable()"
+          ]
+        },
+        "table_constraints": {
+          "property": "table_constraints",
+          "class": "databricks.sdk.service.catalog.TableConstraintsAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "WorkspaceClient.table_constraints.create()",
+            "WorkspaceClient.table_constraints.delete()"
+          ]
+        },
+        "tables": {
+          "property": "tables",
+          "class": "databricks.sdk.service.catalog.TablesAPI",
+          "public_method_count": 7,
+          "example_call_paths": [
+            "WorkspaceClient.tables.create()",
+            "WorkspaceClient.tables.get()",
+            "WorkspaceClient.tables.list()"
+          ]
+        },
+        "tag_policies": {
+          "property": "tag_policies",
+          "class": "databricks.sdk.service.tags.TagPoliciesAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.tag_policies.create_tag_policy()",
+            "WorkspaceClient.tag_policies.delete_tag_policy()",
+            "WorkspaceClient.tag_policies.get_tag_policy()"
+          ]
+        },
+        "temporary_path_credentials": {
+          "property": "temporary_path_credentials",
+          "class": "databricks.sdk.service.catalog.TemporaryPathCredentialsAPI",
+          "public_method_count": 1,
+          "example_call_paths": [
+            "WorkspaceClient.temporary_path_credentials.generate_temporary_path_credentials()"
+          ]
+        },
+        "temporary_table_credentials": {
+          "property": "temporary_table_credentials",
+          "class": "databricks.sdk.service.catalog.TemporaryTableCredentialsAPI",
+          "public_method_count": 1,
+          "example_call_paths": [
+            "WorkspaceClient.temporary_table_credentials.generate_temporary_table_credentials()"
+          ]
+        },
+        "temporary_volume_credentials": {
+          "property": "temporary_volume_credentials",
+          "class": "databricks.sdk.service.catalog.TemporaryVolumeCredentialsAPI",
+          "public_method_count": 1,
+          "example_call_paths": [
+            "WorkspaceClient.temporary_volume_credentials.generate_temporary_volume_credentials()"
+          ]
+        },
+        "token_management": {
+          "property": "token_management",
+          "class": "databricks.sdk.service.settings.TokenManagementAPI",
+          "public_method_count": 9,
+          "example_call_paths": [
+            "WorkspaceClient.token_management.get()",
+            "WorkspaceClient.token_management.list()",
+            "WorkspaceClient.token_management.create_obo_token()"
+          ]
+        },
+        "tokens": {
+          "property": "tokens",
+          "class": "databricks.sdk.service.settings.TokensAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "WorkspaceClient.tokens.create()",
+            "WorkspaceClient.tokens.list()",
+            "WorkspaceClient.tokens.delete()"
+          ]
+        },
+        "users": {
+          "property": "users",
+          "class": "databricks.sdk.service.iam.UsersAPI",
+          "public_method_count": 10,
+          "example_call_paths": [
+            "WorkspaceClient.users.create()",
+            "WorkspaceClient.users.get()",
+            "WorkspaceClient.users.list()"
+          ]
+        },
+        "users_v2": {
+          "property": "users_v2",
+          "class": "databricks.sdk.service.iam.UsersV2API",
+          "public_method_count": 10,
+          "example_call_paths": [
+            "WorkspaceClient.users_v2.create()",
+            "WorkspaceClient.users_v2.get()",
+            "WorkspaceClient.users_v2.list()"
+          ]
+        },
+        "vector_search_endpoints": {
+          "property": "vector_search_endpoints",
+          "class": "databricks.sdk.service.vectorsearch.VectorSearchEndpointsAPI",
+          "public_method_count": 16,
+          "example_call_paths": [
+            "WorkspaceClient.vector_search_endpoints.create_endpoint()",
+            "WorkspaceClient.vector_search_endpoints.create_endpoint_and_wait()",
+            "WorkspaceClient.vector_search_endpoints.delete_endpoint()"
+          ]
+        },
+        "vector_search_indexes": {
+          "property": "vector_search_indexes",
+          "class": "databricks.sdk.service.vectorsearch.VectorSearchIndexesAPI",
+          "public_method_count": 10,
+          "example_call_paths": [
+            "WorkspaceClient.vector_search_indexes.create_index()",
+            "WorkspaceClient.vector_search_indexes.delete_data_vector_index()",
+            "WorkspaceClient.vector_search_indexes.delete_index()"
+          ]
+        },
+        "volumes": {
+          "property": "volumes",
+          "class": "databricks.sdk.service.catalog.VolumesAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.volumes.create()",
+            "WorkspaceClient.volumes.list()",
+            "WorkspaceClient.volumes.delete()"
+          ]
+        },
+        "warehouses": {
+          "property": "warehouses",
+          "class": "databricks.sdk.service.sql.WarehousesAPI",
+          "public_method_count": 24,
+          "example_call_paths": [
+            "WorkspaceClient.warehouses.create()",
+            "WorkspaceClient.warehouses.get()",
+            "WorkspaceClient.warehouses.list()"
+          ]
+        },
+        "workspace": {
+          "property": "workspace",
+          "class": "databricks.sdk.mixins.workspace.WorkspaceExt",
+          "public_method_count": 12,
+          "example_call_paths": [
+            "WorkspaceClient.workspace.list()",
+            "WorkspaceClient.workspace.delete()",
+            "WorkspaceClient.workspace.download()"
+          ]
+        },
+        "workspace_bindings": {
+          "property": "workspace_bindings",
+          "class": "databricks.sdk.service.catalog.WorkspaceBindingsAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "WorkspaceClient.workspace_bindings.get()",
+            "WorkspaceClient.workspace_bindings.get_bindings()",
+            "WorkspaceClient.workspace_bindings.update()"
+          ]
+        },
+        "workspace_conf": {
+          "property": "workspace_conf",
+          "class": "databricks.sdk.service.settings.WorkspaceConfAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "WorkspaceClient.workspace_conf.get_status()",
+            "WorkspaceClient.workspace_conf.set_status()"
+          ]
+        },
+        "workspace_entity_tag_assignments": {
+          "property": "workspace_entity_tag_assignments",
+          "class": "databricks.sdk.service.tags.WorkspaceEntityTagAssignmentsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "WorkspaceClient.workspace_entity_tag_assignments.create_tag_assignment()",
+            "WorkspaceClient.workspace_entity_tag_assignments.delete_tag_assignment()",
+            "WorkspaceClient.workspace_entity_tag_assignments.get_tag_assignment()"
+          ]
+        },
+        "workspace_iam_v2": {
+          "property": "workspace_iam_v2",
+          "class": "databricks.sdk.service.iamv2.WorkspaceIamV2API",
+          "public_method_count": 39,
+          "example_call_paths": [
+            "WorkspaceClient.workspace_iam_v2.create_direct_group_member_proxy()",
+            "WorkspaceClient.workspace_iam_v2.create_group_proxy()",
+            "WorkspaceClient.workspace_iam_v2.create_service_principal_proxy()"
+          ]
+        },
+        "workspace_settings_v2": {
+          "property": "workspace_settings_v2",
+          "class": "databricks.sdk.service.settingsv2.WorkspaceSettingsV2API",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "WorkspaceClient.workspace_settings_v2.get_public_workspace_setting()",
+            "WorkspaceClient.workspace_settings_v2.list_workspace_settings_metadata()",
+            "WorkspaceClient.workspace_settings_v2.patch_public_workspace_setting()"
+          ]
+        }
+      }
+    },
+    "AccountClient": {
+      "class": "databricks.sdk.AccountClient",
+      "top_level_exports": [
+        "AccountClient"
+      ],
+      "direct_public_methods": 1,
+      "indirect_public_methods": 226,
+      "service_properties": 39,
+      "distinct_service_classes": 39,
+      "services": {
+        "access_control": {
+          "property": "access_control",
+          "class": "databricks.sdk.service.iam.AccountAccessControlAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "AccountClient.access_control.get_assignable_roles_for_resource()",
+            "AccountClient.access_control.get_rule_set()",
+            "AccountClient.access_control.update_rule_set()"
+          ]
+        },
+        "api_client": {
+          "property": "api_client",
+          "class": "databricks.sdk.core.ApiClient",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "AccountClient.api_client.do()",
+            "AccountClient.api_client.get_oauth_token()"
+          ]
+        },
+        "billable_usage": {
+          "property": "billable_usage",
+          "class": "databricks.sdk.service.billing.BillableUsageAPI",
+          "public_method_count": 1,
+          "example_call_paths": [
+            "AccountClient.billable_usage.download()"
+          ]
+        },
+        "budget_policy": {
+          "property": "budget_policy",
+          "class": "databricks.sdk.service.billing.BudgetPolicyAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "AccountClient.budget_policy.create()",
+            "AccountClient.budget_policy.get()",
+            "AccountClient.budget_policy.list()"
+          ]
+        },
+        "budgets": {
+          "property": "budgets",
+          "class": "databricks.sdk.service.billing.BudgetsAPI",
+          "public_method_count": 7,
+          "example_call_paths": [
+            "AccountClient.budgets.create()",
+            "AccountClient.budgets.get()",
+            "AccountClient.budgets.list()"
+          ]
+        },
+        "credentials": {
+          "property": "credentials",
+          "class": "databricks.sdk.service.provisioning.CredentialsAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "AccountClient.credentials.create()",
+            "AccountClient.credentials.get()",
+            "AccountClient.credentials.list()"
+          ]
+        },
+        "custom_app_integration": {
+          "property": "custom_app_integration",
+          "class": "databricks.sdk.service.oauth2.CustomAppIntegrationAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "AccountClient.custom_app_integration.create()",
+            "AccountClient.custom_app_integration.get()",
+            "AccountClient.custom_app_integration.list()"
+          ]
+        },
+        "disaster_recovery": {
+          "property": "disaster_recovery",
+          "class": "databricks.sdk.service.disasterrecovery.DisasterRecoveryAPI",
+          "public_method_count": 10,
+          "example_call_paths": [
+            "AccountClient.disaster_recovery.create_failover_group()",
+            "AccountClient.disaster_recovery.create_stable_url()",
+            "AccountClient.disaster_recovery.delete_failover_group()"
+          ]
+        },
+        "encryption_keys": {
+          "property": "encryption_keys",
+          "class": "databricks.sdk.service.provisioning.EncryptionKeysAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "AccountClient.encryption_keys.create()",
+            "AccountClient.encryption_keys.get()",
+            "AccountClient.encryption_keys.list()"
+          ]
+        },
+        "endpoints": {
+          "property": "endpoints",
+          "class": "databricks.sdk.service.networking.EndpointsAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "AccountClient.endpoints.create_endpoint()",
+            "AccountClient.endpoints.delete_endpoint()",
+            "AccountClient.endpoints.get_endpoint()"
+          ]
+        },
+        "federation_policy": {
+          "property": "federation_policy",
+          "class": "databricks.sdk.service.oauth2.AccountFederationPolicyAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "AccountClient.federation_policy.create()",
+            "AccountClient.federation_policy.get()",
+            "AccountClient.federation_policy.list()"
+          ]
+        },
+        "groups": {
+          "property": "groups",
+          "class": "databricks.sdk.service.iam.AccountGroupsAPI",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "AccountClient.groups.create()",
+            "AccountClient.groups.get()",
+            "AccountClient.groups.list()"
+          ]
+        },
+        "groups_v2": {
+          "property": "groups_v2",
+          "class": "databricks.sdk.service.iam.AccountGroupsV2API",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "AccountClient.groups_v2.create()",
+            "AccountClient.groups_v2.get()",
+            "AccountClient.groups_v2.list()"
+          ]
+        },
+        "iam_v2": {
+          "property": "iam_v2",
+          "class": "databricks.sdk.service.iamv2.AccountIamV2API",
+          "public_method_count": 41,
+          "example_call_paths": [
+            "AccountClient.iam_v2.create_direct_group_member()",
+            "AccountClient.iam_v2.create_group()",
+            "AccountClient.iam_v2.create_identity_visibility_filter()"
+          ]
+        },
+        "ip_access_lists": {
+          "property": "ip_access_lists",
+          "class": "databricks.sdk.service.settings.AccountIpAccessListsAPI",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "AccountClient.ip_access_lists.create()",
+            "AccountClient.ip_access_lists.get()",
+            "AccountClient.ip_access_lists.list()"
+          ]
+        },
+        "log_delivery": {
+          "property": "log_delivery",
+          "class": "databricks.sdk.service.billing.LogDeliveryAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "AccountClient.log_delivery.create()",
+            "AccountClient.log_delivery.get()",
+            "AccountClient.log_delivery.list()"
+          ]
+        },
+        "metastore_assignments": {
+          "property": "metastore_assignments",
+          "class": "databricks.sdk.service.catalog.AccountMetastoreAssignmentsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "AccountClient.metastore_assignments.create()",
+            "AccountClient.metastore_assignments.get()",
+            "AccountClient.metastore_assignments.list()"
+          ]
+        },
+        "metastores": {
+          "property": "metastores",
+          "class": "databricks.sdk.service.catalog.AccountMetastoresAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "AccountClient.metastores.create()",
+            "AccountClient.metastores.get()",
+            "AccountClient.metastores.list()"
+          ]
+        },
+        "network_connectivity": {
+          "property": "network_connectivity",
+          "class": "databricks.sdk.service.settings.NetworkConnectivityAPI",
+          "public_method_count": 10,
+          "example_call_paths": [
+            "AccountClient.network_connectivity.create_network_connectivity_configuration()",
+            "AccountClient.network_connectivity.create_private_endpoint_rule()",
+            "AccountClient.network_connectivity.delete_network_connectivity_configuration()"
+          ]
+        },
+        "network_policies": {
+          "property": "network_policies",
+          "class": "databricks.sdk.service.settings.NetworkPoliciesAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "AccountClient.network_policies.create_network_policy_rpc()",
+            "AccountClient.network_policies.delete_network_policy_rpc()",
+            "AccountClient.network_policies.get_network_policy_rpc()"
+          ]
+        },
+        "networks": {
+          "property": "networks",
+          "class": "databricks.sdk.service.provisioning.NetworksAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "AccountClient.networks.create()",
+            "AccountClient.networks.get()",
+            "AccountClient.networks.list()"
+          ]
+        },
+        "o_auth_published_apps": {
+          "property": "o_auth_published_apps",
+          "class": "databricks.sdk.service.oauth2.OAuthPublishedAppsAPI",
+          "public_method_count": 1,
+          "example_call_paths": [
+            "AccountClient.o_auth_published_apps.list()"
+          ]
+        },
+        "private_access": {
+          "property": "private_access",
+          "class": "databricks.sdk.service.provisioning.PrivateAccessAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "AccountClient.private_access.create()",
+            "AccountClient.private_access.get()",
+            "AccountClient.private_access.list()"
+          ]
+        },
+        "private_network_gateways": {
+          "property": "private_network_gateways",
+          "class": "databricks.sdk.service.networking.PrivateNetworkGatewaysAPI",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "AccountClient.private_network_gateways.create_private_network_gateway()",
+            "AccountClient.private_network_gateways.delete_private_network_gateway()",
+            "AccountClient.private_network_gateways.get_private_network_gateway()"
+          ]
+        },
+        "published_app_integration": {
+          "property": "published_app_integration",
+          "class": "databricks.sdk.service.oauth2.PublishedAppIntegrationAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "AccountClient.published_app_integration.create()",
+            "AccountClient.published_app_integration.get()",
+            "AccountClient.published_app_integration.list()"
+          ]
+        },
+        "service_principal_federation_policy": {
+          "property": "service_principal_federation_policy",
+          "class": "databricks.sdk.service.oauth2.ServicePrincipalFederationPolicyAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "AccountClient.service_principal_federation_policy.create()",
+            "AccountClient.service_principal_federation_policy.get()",
+            "AccountClient.service_principal_federation_policy.list()"
+          ]
+        },
+        "service_principal_secrets": {
+          "property": "service_principal_secrets",
+          "class": "databricks.sdk.service.oauth2.ServicePrincipalSecretsAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "AccountClient.service_principal_secrets.create()",
+            "AccountClient.service_principal_secrets.list()",
+            "AccountClient.service_principal_secrets.delete()"
+          ]
+        },
+        "service_principals": {
+          "property": "service_principals",
+          "class": "databricks.sdk.service.iam.AccountServicePrincipalsAPI",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "AccountClient.service_principals.create()",
+            "AccountClient.service_principals.get()",
+            "AccountClient.service_principals.list()"
+          ]
+        },
+        "service_principals_v2": {
+          "property": "service_principals_v2",
+          "class": "databricks.sdk.service.iam.AccountServicePrincipalsV2API",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "AccountClient.service_principals_v2.create()",
+            "AccountClient.service_principals_v2.get()",
+            "AccountClient.service_principals_v2.list()"
+          ]
+        },
+        "settings_v2": {
+          "property": "settings_v2",
+          "class": "databricks.sdk.service.settingsv2.AccountSettingsV2API",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "AccountClient.settings_v2.get_public_account_setting()",
+            "AccountClient.settings_v2.get_public_account_user_preference()",
+            "AccountClient.settings_v2.list_account_settings_metadata()"
+          ]
+        },
+        "storage": {
+          "property": "storage",
+          "class": "databricks.sdk.service.provisioning.StorageAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "AccountClient.storage.create()",
+            "AccountClient.storage.get()",
+            "AccountClient.storage.list()"
+          ]
+        },
+        "storage_credentials": {
+          "property": "storage_credentials",
+          "class": "databricks.sdk.service.catalog.AccountStorageCredentialsAPI",
+          "public_method_count": 5,
+          "example_call_paths": [
+            "AccountClient.storage_credentials.create()",
+            "AccountClient.storage_credentials.get()",
+            "AccountClient.storage_credentials.list()"
+          ]
+        },
+        "usage_dashboards": {
+          "property": "usage_dashboards",
+          "class": "databricks.sdk.service.billing.UsageDashboardsAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "AccountClient.usage_dashboards.create()",
+            "AccountClient.usage_dashboards.get()"
+          ]
+        },
+        "users": {
+          "property": "users",
+          "class": "databricks.sdk.service.iam.AccountUsersAPI",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "AccountClient.users.create()",
+            "AccountClient.users.get()",
+            "AccountClient.users.list()"
+          ]
+        },
+        "users_v2": {
+          "property": "users_v2",
+          "class": "databricks.sdk.service.iam.AccountUsersV2API",
+          "public_method_count": 6,
+          "example_call_paths": [
+            "AccountClient.users_v2.create()",
+            "AccountClient.users_v2.get()",
+            "AccountClient.users_v2.list()"
+          ]
+        },
+        "vpc_endpoints": {
+          "property": "vpc_endpoints",
+          "class": "databricks.sdk.service.provisioning.VpcEndpointsAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "AccountClient.vpc_endpoints.create()",
+            "AccountClient.vpc_endpoints.get()",
+            "AccountClient.vpc_endpoints.list()"
+          ]
+        },
+        "workspace_assignment": {
+          "property": "workspace_assignment",
+          "class": "databricks.sdk.service.iam.WorkspaceAssignmentAPI",
+          "public_method_count": 4,
+          "example_call_paths": [
+            "AccountClient.workspace_assignment.get()",
+            "AccountClient.workspace_assignment.list()",
+            "AccountClient.workspace_assignment.delete()"
+          ]
+        },
+        "workspace_network_configuration": {
+          "property": "workspace_network_configuration",
+          "class": "databricks.sdk.service.settings.WorkspaceNetworkConfigurationAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "AccountClient.workspace_network_configuration.get_workspace_network_option_rpc()",
+            "AccountClient.workspace_network_configuration.update_workspace_network_option_rpc()"
+          ]
+        },
+        "workspaces": {
+          "property": "workspaces",
+          "class": "databricks.sdk.service.provisioning.WorkspacesAPI",
+          "public_method_count": 8,
+          "example_call_paths": [
+            "AccountClient.workspaces.create()",
+            "AccountClient.workspaces.get()",
+            "AccountClient.workspaces.list()"
+          ]
+        }
+      }
+    },
+    "SettingsAPI": {
+      "class": "databricks.sdk.service.settings.SettingsAPI",
+      "top_level_exports": [
+        "SettingsAPI"
+      ],
+      "direct_public_methods": 0,
+      "indirect_public_methods": 42,
+      "service_properties": 16,
+      "distinct_service_classes": 16,
+      "services": {
+        "aibi_dashboard_embedding_access_policy": {
+          "property": "aibi_dashboard_embedding_access_policy",
+          "class": "databricks.sdk.service.settings.AibiDashboardEmbeddingAccessPolicyAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "SettingsAPI.aibi_dashboard_embedding_access_policy.get()",
+            "SettingsAPI.aibi_dashboard_embedding_access_policy.delete()",
+            "SettingsAPI.aibi_dashboard_embedding_access_policy.update()"
+          ]
+        },
+        "aibi_dashboard_embedding_approved_domains": {
+          "property": "aibi_dashboard_embedding_approved_domains",
+          "class": "databricks.sdk.service.settings.AibiDashboardEmbeddingApprovedDomainsAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "SettingsAPI.aibi_dashboard_embedding_approved_domains.get()",
+            "SettingsAPI.aibi_dashboard_embedding_approved_domains.delete()",
+            "SettingsAPI.aibi_dashboard_embedding_approved_domains.update()"
+          ]
+        },
+        "automatic_cluster_update": {
+          "property": "automatic_cluster_update",
+          "class": "databricks.sdk.service.settings.AutomaticClusterUpdateAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "SettingsAPI.automatic_cluster_update.get()",
+            "SettingsAPI.automatic_cluster_update.update()"
+          ]
+        },
+        "compliance_security_profile": {
+          "property": "compliance_security_profile",
+          "class": "databricks.sdk.service.settings.ComplianceSecurityProfileAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "SettingsAPI.compliance_security_profile.get()",
+            "SettingsAPI.compliance_security_profile.update()"
+          ]
+        },
+        "dashboard_email_subscriptions": {
+          "property": "dashboard_email_subscriptions",
+          "class": "databricks.sdk.service.settings.DashboardEmailSubscriptionsAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "SettingsAPI.dashboard_email_subscriptions.get()",
+            "SettingsAPI.dashboard_email_subscriptions.delete()",
+            "SettingsAPI.dashboard_email_subscriptions.update()"
+          ]
+        },
+        "default_namespace": {
+          "property": "default_namespace",
+          "class": "databricks.sdk.service.settings.DefaultNamespaceAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "SettingsAPI.default_namespace.get()",
+            "SettingsAPI.default_namespace.delete()",
+            "SettingsAPI.default_namespace.update()"
+          ]
+        },
+        "default_warehouse_id": {
+          "property": "default_warehouse_id",
+          "class": "databricks.sdk.service.settings.DefaultWarehouseIdAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "SettingsAPI.default_warehouse_id.get()",
+            "SettingsAPI.default_warehouse_id.delete()",
+            "SettingsAPI.default_warehouse_id.update()"
+          ]
+        },
+        "disable_legacy_access": {
+          "property": "disable_legacy_access",
+          "class": "databricks.sdk.service.settings.DisableLegacyAccessAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "SettingsAPI.disable_legacy_access.get()",
+            "SettingsAPI.disable_legacy_access.delete()",
+            "SettingsAPI.disable_legacy_access.update()"
+          ]
+        },
+        "disable_legacy_dbfs": {
+          "property": "disable_legacy_dbfs",
+          "class": "databricks.sdk.service.settings.DisableLegacyDbfsAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "SettingsAPI.disable_legacy_dbfs.get()",
+            "SettingsAPI.disable_legacy_dbfs.delete()",
+            "SettingsAPI.disable_legacy_dbfs.update()"
+          ]
+        },
+        "enable_export_notebook": {
+          "property": "enable_export_notebook",
+          "class": "databricks.sdk.service.settings.EnableExportNotebookAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "SettingsAPI.enable_export_notebook.get_enable_export_notebook()",
+            "SettingsAPI.enable_export_notebook.patch_enable_export_notebook()"
+          ]
+        },
+        "enable_notebook_table_clipboard": {
+          "property": "enable_notebook_table_clipboard",
+          "class": "databricks.sdk.service.settings.EnableNotebookTableClipboardAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "SettingsAPI.enable_notebook_table_clipboard.get_enable_notebook_table_clipboard()",
+            "SettingsAPI.enable_notebook_table_clipboard.patch_enable_notebook_table_clipboard()"
+          ]
+        },
+        "enable_results_downloading": {
+          "property": "enable_results_downloading",
+          "class": "databricks.sdk.service.settings.EnableResultsDownloadingAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "SettingsAPI.enable_results_downloading.get_enable_results_downloading()",
+            "SettingsAPI.enable_results_downloading.patch_enable_results_downloading()"
+          ]
+        },
+        "enhanced_security_monitoring": {
+          "property": "enhanced_security_monitoring",
+          "class": "databricks.sdk.service.settings.EnhancedSecurityMonitoringAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "SettingsAPI.enhanced_security_monitoring.get()",
+            "SettingsAPI.enhanced_security_monitoring.update()"
+          ]
+        },
+        "llm_proxy_partner_powered_workspace": {
+          "property": "llm_proxy_partner_powered_workspace",
+          "class": "databricks.sdk.service.settings.LlmProxyPartnerPoweredWorkspaceAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "SettingsAPI.llm_proxy_partner_powered_workspace.get()",
+            "SettingsAPI.llm_proxy_partner_powered_workspace.delete()",
+            "SettingsAPI.llm_proxy_partner_powered_workspace.update()"
+          ]
+        },
+        "restrict_workspace_admins": {
+          "property": "restrict_workspace_admins",
+          "class": "databricks.sdk.service.settings.RestrictWorkspaceAdminsAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "SettingsAPI.restrict_workspace_admins.get()",
+            "SettingsAPI.restrict_workspace_admins.delete()",
+            "SettingsAPI.restrict_workspace_admins.update()"
+          ]
+        },
+        "sql_results_download": {
+          "property": "sql_results_download",
+          "class": "databricks.sdk.service.settings.SqlResultsDownloadAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "SettingsAPI.sql_results_download.get()",
+            "SettingsAPI.sql_results_download.delete()",
+            "SettingsAPI.sql_results_download.update()"
+          ]
+        }
+      }
+    },
+    "AccountSettingsAPI": {
+      "class": "databricks.sdk.service.settings.AccountSettingsAPI",
+      "top_level_exports": [
+        "AccountSettingsAPI"
+      ],
+      "direct_public_methods": 0,
+      "indirect_public_methods": 17,
+      "service_properties": 7,
+      "distinct_service_classes": 7,
+      "services": {
+        "csp_enablement_account": {
+          "property": "csp_enablement_account",
+          "class": "databricks.sdk.service.settings.CspEnablementAccountAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "AccountSettingsAPI.csp_enablement_account.get()",
+            "AccountSettingsAPI.csp_enablement_account.update()"
+          ]
+        },
+        "disable_legacy_features": {
+          "property": "disable_legacy_features",
+          "class": "databricks.sdk.service.settings.DisableLegacyFeaturesAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "AccountSettingsAPI.disable_legacy_features.get()",
+            "AccountSettingsAPI.disable_legacy_features.delete()",
+            "AccountSettingsAPI.disable_legacy_features.update()"
+          ]
+        },
+        "enable_ip_access_lists": {
+          "property": "enable_ip_access_lists",
+          "class": "databricks.sdk.service.settings.EnableIpAccessListsAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "AccountSettingsAPI.enable_ip_access_lists.get()",
+            "AccountSettingsAPI.enable_ip_access_lists.delete()",
+            "AccountSettingsAPI.enable_ip_access_lists.update()"
+          ]
+        },
+        "esm_enablement_account": {
+          "property": "esm_enablement_account",
+          "class": "databricks.sdk.service.settings.EsmEnablementAccountAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "AccountSettingsAPI.esm_enablement_account.get()",
+            "AccountSettingsAPI.esm_enablement_account.update()"
+          ]
+        },
+        "llm_proxy_partner_powered_account": {
+          "property": "llm_proxy_partner_powered_account",
+          "class": "databricks.sdk.service.settings.LlmProxyPartnerPoweredAccountAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "AccountSettingsAPI.llm_proxy_partner_powered_account.get()",
+            "AccountSettingsAPI.llm_proxy_partner_powered_account.update()"
+          ]
+        },
+        "llm_proxy_partner_powered_enforce": {
+          "property": "llm_proxy_partner_powered_enforce",
+          "class": "databricks.sdk.service.settings.LlmProxyPartnerPoweredEnforceAPI",
+          "public_method_count": 2,
+          "example_call_paths": [
+            "AccountSettingsAPI.llm_proxy_partner_powered_enforce.get()",
+            "AccountSettingsAPI.llm_proxy_partner_powered_enforce.update()"
+          ]
+        },
+        "personal_compute": {
+          "property": "personal_compute",
+          "class": "databricks.sdk.service.settings.PersonalComputeAPI",
+          "public_method_count": 3,
+          "example_call_paths": [
+            "AccountSettingsAPI.personal_compute.get()",
+            "AccountSettingsAPI.personal_compute.delete()",
+            "AccountSettingsAPI.personal_compute.update()"
+          ]
+        }
+      }
+    },
+    "PostgresAPI": {
+      "class": "databricks.sdk.service.postgres.PostgresAPI",
+      "top_level_exports": [
+        "PostgresAPI"
+      ],
+      "direct_public_methods": 63,
+      "indirect_public_methods": 0,
+      "service_properties": 0,
+      "distinct_service_classes": 0,
+      "services": {}
+    },
+    "ExperimentsAPI": {
+      "class": "databricks.sdk.service.ml.ExperimentsAPI",
+      "top_level_exports": [
+        "ExperimentsAPI"
+      ],
+      "direct_public_methods": 43,
+      "indirect_public_methods": 0,
+      "service_properties": 0,
+      "distinct_service_classes": 0,
+      "services": {}
+    },
+    "AccountIamV2API": {
+      "class": "databricks.sdk.service.iamv2.AccountIamV2API",
+      "top_level_exports": [
+        "AccountIamV2API"
+      ],
+      "direct_public_methods": 41,
+      "indirect_public_methods": 0,
+      "service_properties": 0,
+      "distinct_service_classes": 0,
+      "services": {}
+    },
+    "WorkspaceIamV2API": {
+      "class": "databricks.sdk.service.iamv2.WorkspaceIamV2API",
+      "top_level_exports": [
+        "WorkspaceIamV2API"
+      ],
+      "direct_public_methods": 39,
+      "indirect_public_methods": 0,
+      "service_properties": 0,
+      "distinct_service_classes": 0,
+      "services": {}
+    },
+    "AppsAPI": {
+      "class": "databricks.sdk.service.apps.AppsAPI",
+      "top_level_exports": [
+        "AppsAPI"
+      ],
+      "direct_public_methods": 36,
+      "indirect_public_methods": 0,
+      "service_properties": 0,
+      "distinct_service_classes": 0,
+      "services": {}
+    },
+    "ModelRegistryAPI": {
+      "class": "databricks.sdk.service.ml.ModelRegistryAPI",
+      "top_level_exports": [
+        "ModelRegistryAPI"
+      ],
+      "direct_public_methods": 36,
+      "indirect_public_methods": 0,
+      "service_properties": 0,
+      "distinct_service_classes": 0,
+      "services": {}
+    }
+  }
+}

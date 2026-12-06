@@ -4,7 +4,6 @@ import textwrap
 from itertools import islice
 import json
 from pathlib import Path
-from databricks.sdk.service.jobs import JobsAPI
 
 
 VALID_VIEWS = {
@@ -78,11 +77,12 @@ def inspect_object(
     preview_iterable=False,
     preview_limit=5,
 ):
+    object_class = obj if inspect.isclass(obj) else type(obj)
     info = {
         "object": {
             "type": type(obj).__name__,
-            "module": type(obj).__module__,
-            "class_name": obj.__class__.__name__,
+            "module": object_class.__module__,
+            "class_name": object_class.__name__,
             "repr": repr(obj),
         },
         "properties": [],
@@ -111,6 +111,7 @@ def inspect_object(
             "is_private": is_private,
             "type": None,
             "value_preview": None,
+            "return_annotation": None,
             "accessed": False,
             "error": None,
         }
@@ -129,7 +130,7 @@ def inspect_object(
             static_attr = inspect.getattr_static(obj, name)
             is_method = callable(static_attr)
 
-            if not is_method:
+            if not is_method and not isinstance(static_attr, property):
                 try:
                     runtime_attr = getattr(obj, name)
                     is_method = callable(runtime_attr)
@@ -166,6 +167,13 @@ def inspect_object(
                 info["methods"].append(method_info)
 
             else:
+                if isinstance(static_attr, property) and static_attr.fget is not None:
+                    annotations = inspect.get_annotations(static_attr.fget, eval_str=False)
+                    if "return" in annotations:
+                        property_info["return_annotation"] = inspect.formatannotation(
+                            annotations["return"]
+                        )
+
                 if include_property_values:
                     try:
                         runtime_attr = getattr(obj, name)
@@ -789,6 +797,13 @@ def build_method_tree(info):
 
     public_methods = {}
     private_methods = {}
+    properties = {"public": {}, "private": {}}
+    for prop in info.get("properties", []):
+        visibility = "private" if prop.get("is_private") else "public"
+        properties[visibility][prop["name"]] = {
+            "type": prop.get("type"),
+            "return_annotation": prop.get("return_annotation"),
+        }
 
     for method in methods:
 
@@ -835,6 +850,7 @@ def build_method_tree(info):
             "module": obj.get("module"),
             "class_name": obj.get("class_name"),
         },
+        "properties": properties,
         "methods": {
             "public": public_methods,
             "private": private_methods,
@@ -849,7 +865,7 @@ def save_json(storage_map, output_path):
     with output_path.open("w", encoding="utf-8") as file:
         json.dump(storage_map, file, indent=4, ensure_ascii=False)
 
-    print(f"✓ Saved storage map to: {output_path}")
+    print(f"Saved JSON to {output_path}")
 
 
 def to_hierarchy(data):
@@ -928,7 +944,7 @@ def build_object_map(*objects, map_output_path=None, hierarchy_output_path=None,
 
     for obj in objects:
         info = inspect_object(obj)
-        object_name = type(obj).__name__
+        object_name = info["object"]["class_name"]
 
         object_map[object_name] = build_method_tree(info)
 
@@ -982,13 +998,31 @@ def categorize_return_annotation(annotation):
     return "object"
 
 
-def main():
-    output_dir = Path(__file__).resolve().parent / "data" / "object_explorer"
-    hierarchy_path = output_dir / "databricks_jobs_hierarchy.json"
-
-    build_object_map(JobsAPI, hierarchy_output_path=hierarchy_path)
-    print(f"Saved hierarchy to {hierarchy_path}")
-
-
 if __name__ == "__main__":
-    main()
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Export a Python SDK hierarchy")
+    parser.add_argument("--package", help="Installed Python import name, such as databricks.sdk")
+    parser.add_argument("--output", type=Path, help="Destination JSON path")
+    args = parser.parse_args()
+
+    if args.package:
+        from sdk_hierarchy import build_package_hierarchy
+
+        try:
+            hierarchy = build_package_hierarchy(args.package)
+        except ValueError as error:
+            parser.error(str(error))
+        output = args.output or Path("data/object_explorer") / f"{args.package}_hierarchy.json"
+        save_json(hierarchy, output)
+        raise SystemExit(0)
+
+    from databricks.sdk import WorkspaceClient
+
+    output_path = (
+        Path(__file__).resolve().parent
+        / "data"
+        / "object_explorer"
+        / "databricks_workspace_hierarchy.json"
+    )
+    build_object_map(WorkspaceClient, hierarchy_output_path=args.output or output_path)

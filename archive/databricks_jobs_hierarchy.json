@@ -1,0 +1,722 @@
+{
+    "type": {
+        "object": {
+            "type": "type",
+            "module": "builtins",
+            "class_name": "type"
+        },
+        "methods": {
+            "public": {
+                "get_workspace_id": {
+                    "signature": "(self) -> int",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_OR_KEYWORD",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": "<class 'int'>",
+                        "type": "int",
+                        "category": "primitive"
+                    }
+                }
+            },
+            "private": {
+                "__class__": {
+                    "signature": null,
+                    "parameters": {},
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__delattr__": {
+                    "signature": "(self, name, /)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        },
+                        "name": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__dir__": {
+                    "signature": "(self, /)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__eq__": {
+                    "signature": "(self, value, /)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        },
+                        "value": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__format__": {
+                    "signature": "(self, format_spec, /)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        },
+                        "format_spec": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__ge__": {
+                    "signature": "(self, value, /)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        },
+                        "value": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__getattribute__": {
+                    "signature": "(self, name, /)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        },
+                        "name": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__getstate__": {
+                    "signature": "(self, /)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__gt__": {
+                    "signature": "(self, value, /)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        },
+                        "value": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__hash__": {
+                    "signature": "(self, /)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__init__": {
+                    "signature": "(self, *, host: Optional[str] = None, account_id: Optional[str] = None, username: Optional[str] = None, password: Optional[str] = None, client_id: Optional[str] = None, client_secret: Optional[str] = None, token: Optional[str] = None, profile: Optional[str] = None, config_file: Optional[str] = None, group_id: Optional[str] = None, azure_workspace_resource_id: Optional[str] = None, azure_client_secret: Optional[str] = None, azure_client_id: Optional[str] = None, azure_tenant_id: Optional[str] = None, azure_environment: Optional[str] = None, auth_type: Optional[str] = None, cluster_id: Optional[str] = None, google_credentials: Optional[str] = None, google_service_account: Optional[str] = None, workspace_id: Optional[int] = None, debug_truncate_bytes: Optional[int] = None, debug_headers: Optional[bool] = None, product='unknown', product_version='0.0.0', credentials_strategy: Optional[databricks.sdk.credentials_provider.CredentialsStrategy] = None, credentials_provider: Optional[databricks.sdk.credentials_provider.CredentialsStrategy] = None, token_audience: Optional[str] = None, config: Optional[databricks.sdk.config.Config] = None, scopes: Optional[List[str]] = None, authorization_details: Optional[List[databricks.sdk.oauth.AuthorizationDetail]] = None, custom_headers: Optional[dict] = None, http_adapter: Optional[requests.adapters.BaseAdapter] = None)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_OR_KEYWORD",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        },
+                        "host": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "account_id": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "username": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "password": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "client_id": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "client_secret": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "token": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "profile": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "config_file": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "group_id": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "azure_workspace_resource_id": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "azure_client_secret": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "azure_client_id": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "azure_tenant_id": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "azure_environment": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "auth_type": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "cluster_id": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "google_credentials": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "google_service_account": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "workspace_id": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[int]",
+                            "type": "Optional[int]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "debug_truncate_bytes": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[int]",
+                            "type": "Optional[int]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "debug_headers": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[bool]",
+                            "type": "Optional[bool]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "product": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": "'unknown'",
+                            "required": false
+                        },
+                        "product_version": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": "'0.0.0'",
+                            "required": false
+                        },
+                        "credentials_strategy": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[databricks.sdk.credentials_provider.CredentialsStrategy]",
+                            "type": "Optional[databricks.sdk.credentials_provider.CredentialsStrategy]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "credentials_provider": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[databricks.sdk.credentials_provider.CredentialsStrategy]",
+                            "type": "Optional[databricks.sdk.credentials_provider.CredentialsStrategy]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "token_audience": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[str]",
+                            "type": "Optional[str]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "config": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[databricks.sdk.config.Config]",
+                            "type": "Optional[databricks.sdk.config.Config]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "scopes": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[typing.List[str]]",
+                            "type": "Optional[List[str]]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "authorization_details": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[typing.List[databricks.sdk.oauth.AuthorizationDetail]]",
+                            "type": "Optional[List[databricks.sdk.oauth.AuthorizationDetail]]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "custom_headers": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[dict]",
+                            "type": "Optional[dict]",
+                            "default": "None",
+                            "required": false
+                        },
+                        "http_adapter": {
+                            "kind": "KEYWORD_ONLY",
+                            "annotation": "typing.Optional[requests.adapters.BaseAdapter]",
+                            "type": "Optional[requests.adapters.BaseAdapter]",
+                            "default": "None",
+                            "required": false
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__init_subclass__": {
+                    "signature": "()",
+                    "parameters": {},
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__le__": {
+                    "signature": "(self, value, /)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        },
+                        "value": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__lt__": {
+                    "signature": "(self, value, /)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        },
+                        "value": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__ne__": {
+                    "signature": "(self, value, /)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        },
+                        "value": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__new__": {
+                    "signature": "(*args, **kwargs)",
+                    "parameters": {
+                        "args": {
+                            "kind": "VAR_POSITIONAL",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": false
+                        },
+                        "kwargs": {
+                            "kind": "VAR_KEYWORD",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": false
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__reduce__": {
+                    "signature": "(self, /)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__reduce_ex__": {
+                    "signature": "(self, protocol, /)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        },
+                        "protocol": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__repr__": {
+                    "signature": "(self)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_OR_KEYWORD",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__setattr__": {
+                    "signature": "(self, name, value, /)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        },
+                        "name": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        },
+                        "value": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__sizeof__": {
+                    "signature": "(self, /)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__str__": {
+                    "signature": "(self, /)",
+                    "parameters": {
+                        "self": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                },
+                "__subclasshook__": {
+                    "signature": "(object, /)",
+                    "parameters": {
+                        "object": {
+                            "kind": "POSITIONAL_ONLY",
+                            "annotation": null,
+                            "type": null,
+                            "default": null,
+                            "required": true
+                        }
+                    },
+                    "return": {
+                        "annotation": null,
+                        "type": null,
+                        "category": "not_annotated"
+                    }
+                }
+            }
+        }
+    }
+}
